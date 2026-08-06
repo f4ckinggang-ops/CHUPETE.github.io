@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>miArgentina - Documentos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Public Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-200 flex justify-center items-center min-h-screen">
+
+    <!-- Contenedor principal a pantalla completa (sin borde de celular) -->
+    <div class="w-full max-w-md bg-gray-100 min-h-screen flex flex-col justify-between shadow-lg relative overflow-x-hidden">
+        
+        <div class="flex-1 pb-24">
+            
+            <!-- Cabecera Azul -->
+            <div class="bg-[#3b41b5] text-white px-5 pt-4 pb-4 flex items-center shadow-sm sticky top-0 z-20">
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="text-white text-xl focus:outline-none">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                    <h1 class="font-bold text-[18px] tracking-wide">Documentos</h1>
+                </div>
+            </div>
+
+            <!-- Contenido de Documentos -->
+            <div class="px-3 mt-4 space-y-3">
+                
+                <!-- Tarjeta Desplegable DNI -->
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+                    
+                    <!-- Cabecera del Acordeón -->
+                    <div class="p-4 flex items-center justify-between cursor-pointer">
+                        <div class="flex items-center space-x-3.5">
+                            <div class="text-[#3b41b5] text-2xl">
+                                <i class="fa-regular fa-id-card"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 text-[15px] leading-tight">Documento Nacional de<br>Identidad (DNI)</h3>
+                        </div>
+                        <i class="fa-solid fa-chevron-up text-gray-400 text-sm"></i>
+                    </div>
+
+                    <hr class="border-gray-100">
+
+                    <!-- Cuerpo Desplegado -->
+                    <div class="p-4 flex flex-col items-center">
+                        
+                        <!-- Botón Principal Ver DNI Digital -->
+                        <a href="dni_digital.html" class="w-full bg-[#3b41b5] hover:bg-[#31359c] text-white font-bold py-3.5 px-4 rounded-xl text-center shadow-sm transition text-[15px]">
+                            Ver DNI Digital
+                        </a>
+
+                        <div class="w-full text-left mt-3">
+                            <p class="text-xs text-gray-500">Datos suministrados por</p>
+                            <p class="text-xs font-bold text-[#3b41b5] tracking-wide">RENAPER</p>
+                        </div>
+
+                        <hr class="w-full border-gray-100 my-4">
+
+                        <p class="text-xs text-gray-600 text-center px-2 leading-relaxed mb-4">
+                            Recordá que podés solicitar el DNI para vos y tus hijos y tenerlos disponibles en la App.
+                        </p>
+
+                        <!-- Botón Solicitar DNI Digital -->
+                        <a href="#" class="w-full border-2 border-[#3b41b5] text-[#3b41b5] hover:bg-blue-50 font-bold py-3 px-4 rounded-xl text-center transition text-[14px]">
+                            Solicitar DNI Digital
+                        </a>
+                    </div>
+
+                    <hr class="border-gray-100">
+
+                    <!-- Opción Cambio de Dispositivo -->
+                    <div class="p-4 flex items-center space-x-3 cursor-pointer hover:bg-gray-50">
+                        <div class="text-[#3b41b5] text-lg">
+                            <i class="fa-solid fa-circle-info"></i>
+                        </div>
+                        <span class="text-xs font-bold text-[#3b41b5]">Cambié o voy a cambiar de dispositivo</span>
+                    </div>
+
+                </div>
+
+                <!-- Tarjeta Licencia de Conducir (Acordeón Cerrado) -->
+                <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-200 flex items-center justify-between cursor-pointer hover:bg-gray-50 transition">
+                    <div class="flex items-center space-x-3.5">
+                        <div class="text-[#3b41b5] text-2xl">
+                            <i class="fa-regular fa-id-card"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 text-[15px]">Licencia Nacional de Conducir</h3>
+                    </div>
+                    <i class="fa-solid fa-chevron-down text-gray-400 text-sm"></i>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Barra Inferior de Navegación Fija -->
+        <div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white border-t border-gray-200 py-2.5 px-6 flex justify-between items-center z-30">
+            <a href="index.html" class="flex flex-col items-center text-[#3b41b5]">
+                <i class="fa-solid fa-house text-lg"></i>
+                <span class="text-[10px] font-bold mt-1">Inicio</span>
+            </a>
+            <a href="#" class="flex flex-col items-center text-gray-400">
+                <i class="fa-regular fa-newspaper text-lg"></i>
+                <span class="text-[10px] font-medium mt-1">Novedades</span>
+            </a>
+            <a href="#" class="flex flex-col items-center text-gray-400">
+                <i class="fa-solid fa-phone text-lg"></i>
+                <span class="text-[10px] font-medium mt-1">Teléfonos</span>
+            </a>
+            <a href="#" class="flex flex-col items-center text-gray-400">
+                <i class="fa-regular fa-face-smile text-lg"></i>
+                <span class="text-[10px] font-medium mt-1">Tina</span>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>

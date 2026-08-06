@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>miArgentina - Inicio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-100 flex justify-center items-center min-h-screen font-sans">
+
+    <!-- Contenedor principal de pantalla completa (sin borde de celular) -->
+    <div class="w-full max-w-md bg-gray-50 min-h-screen flex flex-col justify-between shadow-lg relative overflow-x-hidden">
+        
+        <div class="flex-1 overflow-y-auto pb-24">
+            
+            <!-- Cabecera Azul -->
+            <div class="bg-[#2a38b1] text-white px-5 pt-8 pb-8 rounded-b-[30px] relative">
+                <div class="flex justify-between items-center mb-4">
+                    <button class="text-white text-xl focus:outline-none"><i class="fa-solid fa-bars"></i></button>
+                    <span class="font-bold text-lg tracking-wide">mi<span class="font-light">Argentina</span></span>
+                    <div class="relative">
+                        <div class="w-9 h-9 bg-gray-300 rounded-full flex items-center justify-center text-gray-600 overflow-hidden border-2 border-white shadow-sm">
+                            <i class="fa-solid fa-user text-lg"></i>
+                        </div>
+                        <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></span>
+                    </div>
+                </div>
+
+                <div class="text-center mt-2">
+                    <p id="user-greeting" class="text-lg font-medium">¡Hola !</p>
+                </div>
+            </div>
+
+            <!-- Tarjeta de Estado Verde -->
+            <div class="px-5 -mt-4">
+                <div class="bg-[#d4edda] text-[#155724] p-4 rounded-2xl shadow-sm flex items-center justify-between border border-[#c3e6cb]">
+                    <div>
+                        <p class="font-bold text-sm leading-snug">¡Todas tus credenciales<br>están al día!</p>
+                    </div>
+                    <div class="relative bg-white p-2.5 rounded-xl shadow-sm border border-gray-100 flex items-center justify-center">
+                        <i class="regular fa-id-card text-2xl text-[#2a38b1]"></i>
+                        <span class="absolute -top-1 -right-1 bg-green-500 text-white rounded-full w-4 h-4 flex items-center justify-center text-[10px] shadow-sm">
+                            <i class="fa-solid fa-check text-[8px]"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección principal: Grid de Accesos -->
+            <div class="px-5 mt-6">
+                <h2 class="text-gray-900 font-bold text-lg mb-4">¿Qué necesitás hoy?</h2>
+
+                <div class="grid grid-cols-4 gap-3">
+                    <a href="documentos.html" class="bg-white p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center text-center border border-gray-100 hover:bg-gray-50 transition cursor-pointer">
+                        <div class="text-[#2a38b1] mb-2 text-2xl"><i class="fa-regular fa-id-card"></i></div>
+                        <span class="text-xs font-semibold text-gray-700">Documentos</span>
+                    </a>
+                    <a href="#" class="bg-white p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center text-center border border-gray-100 hover:bg-gray-50 transition cursor-pointer">
+                        <div class="text-[#2a38b1] mb-2 text-2xl"><i class="fa-solid fa-car"></i></div>
+                        <span class="text-xs font-semibold text-gray-700">Vehículos</span>
+                    </a>
+                    <a href="#" class="bg-white p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center text-center border border-gray-100 hover:bg-gray-50 transition cursor-pointer">
+                        <div class="text-[#2a38b1] mb-2 text-2xl"><i class="fa-solid fa-briefcase"></i></div>
+                        <span class="text-xs font-semibold text-gray-700">Trabajo</span>
+                    </a>
+                    <a href="#" class="bg-white p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center text-center border border-gray-100 hover:bg-gray-50 transition cursor-pointer">
+                        <div class="text-[#2a38b1] mb-2 text-2xl"><i class="fa-regular fa-heart"></i></div>
+                        <span class="text-xs font-semibold text-gray-700">Salud</span>
+                    </a>
+                    <a href="#" class="bg-white p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center text-center border border-gray-100 hover:bg-gray-50 transition cursor-pointer">
+                        <div class="text-[#2a38b1] mb-2 text-2xl"><i class="fa-solid fa-wallet"></i></div>
+                        <span class="text-xs font-semibold text-gray-700">Cobros</span>
+                    </a>
+                    <a href="#" class="bg-white p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center text-center border border-gray-100 hover:bg-gray-50 transition cursor-pointer">
+                        <div class="text-[#2a38b1] mb-2 text-2xl"><i class="fa-regular fa-file-lines"></i></div>
+                        <span class="text-xs font-semibold text-gray-700">Trámites</span>
+                    </a>
+                    <a href="#" class="bg-white p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center text-center border border-gray-100 hover:bg-gray-50 transition cursor-pointer">
+                        <div class="text-[#2a38b1] mb-2 text-2xl"><i class="fa-solid fa-ticket"></i></div>
+                        <span class="text-xs font-semibold text-gray-700">Turnos</span>
+                    </a>
+                    
+                    <!-- Botón Hijos (Abre el panel secreto de configuración) -->
+                    <div id="btn-hijos" class="bg-white p-3 rounded-2xl shadow-sm flex flex-col items-center justify-center text-center border border-gray-100 hover:bg-gray-50 transition cursor-pointer">
+                        <div class="text-[#2a38b1] mb-2 text-2xl"><i class="fa-solid fa-user-group"></i></div>
+                        <span class="text-xs font-semibold text-gray-700">Hijos</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feriado -->
+            <div class="px-5 mt-6 mb-6">
+                <div class="bg-[#dbeafe] p-4 rounded-2xl shadow-sm flex items-center space-x-4 border border-[#bfdbfe]">
+                    <div class="bg-white p-3 rounded-xl shadow-sm flex flex-col items-center justify-center">
+                        <i class="fa-regular fa-calendar-days text-3xl text-[#2a38b1]"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-gray-500 font-medium">Próximo feriado</p>
+                        <h4 class="font-bold text-gray-900 text-sm">17 de Agosto</h4>
+                        <p class="text-[11px] text-gray-600 leading-tight mt-0.5">Paso a la Inmortalidad del Gral. José de San Martín.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Barra Inferior -->
+        <div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white border-t border-gray-200 py-2.5 px-6 flex justify-between items-center z-10">
+            <a href="index.html" class="flex flex-col items-center text-[#2a38b1]">
+                <i class="fa-solid fa-house text-lg"></i>
+                <span class="text-[10px] font-bold mt-1">Inicio</span>
+            </a>
+            <a href="#" class="flex flex-col items-center text-gray-400">
+                <i class="fa-regular fa-newspaper text-lg"></i>
+                <span class="text-[10px] font-medium mt-1">Novedades</span>
+            </a>
+            <a href="#" class="flex flex-col items-center text-gray-400">
+                <i class="fa-solid fa-phone text-lg"></i>
+                <span class="text-[10px] font-medium mt-1">Teléfonos</span>
+            </a>
+            <a href="#" class="flex flex-col items-center text-gray-400">
+                <i class="fa-regular fa-face-smile text-lg"></i>
+                <span class="text-[10px] font-medium mt-1">Tina</span>
+            </a>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- MODAL SECRETO (HIJOS): DATOS Y FIRMA TÁCTIL -->
+        <!-- ========================================== -->
+        <div id="modal-config" class="fixed inset-0 bg-black/60 z-50 hidden flex-col justify-end sm:justify-center items-center px-4 backdrop-blur-sm transition-opacity">
+            <div class="bg-white w-full max-h-[90vh] overflow-y-auto rounded-t-3xl sm:rounded-2xl p-5 shadow-2xl">
+                <div class="flex justify-between items-center mb-3">
+                    <h3 class="text-base font-bold text-[#2a38b1]">Configuración Avanzada DNI</h3>
+                    <button id="btn-cerrar-modal" class="text-gray-400 hover:text-gray-700 text-xl"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                
+                <div class="space-y-3 text-xs">
+                    <div>
+                        <label class="font-semibold text-gray-600 mb-0.5 block">Nombre/s</label>
+                        <input type="text" id="input-nombre" class="w-full border border-gray-300 rounded-lg p-2 text-xs focus:outline-none focus:border-[#2a38b1]">
+                    </div>
+                    <div>
+                        <label class="font-semibold text-gray-600 mb-0.5 block">Apellido/s</label>
+                        <input type="text" id="input-apellido" class="w-full border border-gray-300 rounded-lg p-2 text-xs focus:outline-none focus:border-[#2a38b1]">
+                    </div>
+                    <div>
+                        <label class="font-semibold text-gray-600 mb-0.5 block">Número de DNI</label>
+                        <input type="number" id="input-dni" class="w-full border border-gray-300 rounded-lg p-2 text-xs focus:outline-none focus:border-[#2a38b1]">
+                    </div>
+                    <div>
+                        <label class="font-semibold text-gray-600 mb-0.5 block">URL de tu Foto Carné</label>
+                        <input type="text" id="input-foto" class="w-full border border-gray-300 rounded-lg p-2 text-xs focus:outline-none focus:border-[#2a38b1]" placeholder="Link de imagen">
+                    </div>
+                    <div>
+                        <label class="font-semibold text-gray-600 mb-0.5 block">Fecha de Nacimiento</label>
+                        <input type="text" id="input-birth" class="w-full border border-gray-300 rounded-lg p-2 text-xs focus:outline-none focus:border-[#2a38b1]" placeholder="Ej: 21 SET/ SET 2008">
+                    </div>
+                    <div>
+                        <label class="font-semibold text-gray-600 mb-0.5 block">Fecha de Emisión</label>
+                        <input type="text" id="input-issue" class="w-full border border-gray-300 rounded-lg p-2 text-xs focus:outline-none focus:border-[#2a38b1]" placeholder="Ej: 09 FEB/ FEB 2023">
+                    </div>
+                    <div>
+                        <label class="font-semibold text-gray-600 mb-0.5 block">Fecha de Vencimiento</label>
+                        <input type="text" id="input-expiry" class="w-full border border-gray-300 rounded-lg p-2 text-xs focus:outline-none focus:border-[#2a38b1]" placeholder="Ej: 09 FEB/ FEB 2038">
+                    </div>
+                    
+                    <!-- RECUADRO DE FIRMA TÁCTIL -->
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <label class="font-semibold text-gray-600">Dibujá tu Firma (con el dedo o mouse)</label>
+                            <button type="button" id="btn-limpiar-firma" class="text-red-500 text-[10px] font-bold hover:underline">Limpiar</button>
+                        </div>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg bg-gray-50 overflow-hidden relative touch-none">
+                            <canvas id="signature-pad" class="w-full h-24 cursor-crosshair"></canvas>
+                        </div>
+                    </div>
+                    
+                    <button id="btn-guardar-datos" class="w-full bg-[#2a38b1] text-white font-bold py-2.5 rounded-xl mt-1 hover:bg-[#1f2a85] transition text-sm">
+                        Guardar Cambios
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- FIN MODAL -->
+
+    </div>
+
+    <!-- Script de Lógica e Interacción Táctil -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const btnHijos = document.getElementById('btn-hijos');
+            const modalConfig = document.getElementById('modal-config');
+            const btnCerrarModal = document.getElementById('btn-cerrar-modal');
+            const btnGuardarDatos = document.getElementById('btn-guardar-datos');
+            const btnLimpiarFirma = document.getElementById('btn-limpiar-firma');
+            const saludoIndex = document.getElementById('user-greeting');
+            
+            const inputNombre = document.getElementById('input-nombre');
+            const inputApellido = document.getElementById('input-apellido');
+            const inputDni = document.getElementById('input-dni');
+            const inputFoto = document.getElementById('input-foto');
+            const inputBirth = document.getElementById('input-birth');
+            const inputIssue = document.getElementById('input-issue');
+            const inputExpiry = document.getElementById('input-expiry');
+
+            const canvas = document.getElementById('signature-pad');
+            const ctx = canvas.getContext('2d');
+            let isDrawing = false;
+
+            function resizeCanvas() {
+                const rect = canvas.getBoundingClientRect();
+                canvas.width = rect.width;
+                canvas.height = rect.height;
+                ctx.fillStyle = "#FFFFFF";
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                ctx.strokeStyle = "#000000";
+                ctx.lineWidth = 2;
+                ctx.lineCap = "round";
+                loadExistingSignature();
+            }
+
+            function getPos(e) {
+                const rect = canvas.getBoundingClientRect();
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                return {
+                    x: clientX - rect.left,
+                    y: clientY - rect.top
+                };
+            }
+
+            canvas.addEventListener('mousedown', (e) => { 
+                isDrawing = true; 
+                const pos = getPos(e); 
+                ctx.beginPath(); 
+                ctx.moveTo(pos.x, pos.y); 
+            });
+            canvas.addEventListener('mousemove', (e) => { 
+                if (!isDrawing) return; 
+                const pos = getPos(e); 
+                ctx.lineTo(pos.x, pos.y); 
+                ctx.stroke(); 
+            });
+            canvas.addEventListener('mouseup', () => isDrawing = false);
+            canvas.addEventListener('mouseleave', () => isDrawing = false);
+
+            canvas.addEventListener('touchstart', (e) => { 
+                isDrawing = true; 
+                const pos = getPos(e); 
+                ctx.beginPath(); 
+                ctx.moveTo(pos.x, pos.y); 
+                e.preventDefault(); 
+            });
+            canvas.addEventListener('touchmove', (e) => { 
+                if (!isDrawing) return; 
+                const pos = getPos(e); 
+                ctx.lineTo(pos.x, pos.y); 
+                ctx.stroke(); 
+                e.preventDefault(); 
+            });
+            canvas.addEventListener('touchend', () => isDrawing = false);
+
+            btnLimpiarFirma.addEventListener('click', () => {
+                ctx.fillStyle = "#FFFFFF";
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+            });
+
+            function loadExistingSignature() {
+                const savedSig = localStorage.getItem('miArg_Firma');
+                if (savedSig) {
+                    const img = new Image();
+                    img.src = savedSig;
+                    img.onload = () => {
+                        ctx.fillStyle = "#FFFFFF";
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+                        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    }
+                } else {
+                    ctx.fillStyle = "#FFFFFF";
+                    ctx.fillRect(0, 0, canvas.width, canvas.height);
+                }
+            }
+
+            const cargarDatos = () => {
+                const nombreGuardado = localStorage.getItem('miArg_Nombre');
+                if (nombreGuardado) saludoIndex.textContent = `¡Hola ${nombreGuardado}!`;
+
+                inputNombre.value = localStorage.getItem('miArg_Nombre') || '';
+                inputApellido.value = localStorage.getItem('miArg_Apellido') || '';
+                inputDni.value = localStorage.getItem('miArg_Dni') || '';
+                inputFoto.value = localStorage.getItem('miArg_Foto') || '';
+                inputBirth.value = localStorage.getItem('miArg_Birth') || '21 SET/ SET 2008';
+                inputIssue.value = localStorage.getItem('miArg_Issue') || '09 FEB/ FEB 2023';
+                inputExpiry.value = localStorage.getItem('miArg_Expiry') || '09 FEB/ FEB 2038';
+            };
+
+            cargarDatos();
+
+            btnHijos.addEventListener('click', () => {
+                modalConfig.classList.remove('hidden');
+                modalConfig.classList.add('flex');
+                setTimeout(resizeCanvas, 50);
+            });
+
+            btnCerrarModal.addEventListener('click', () => {
+                modalConfig.classList.add('hidden');
+                modalConfig.classList.remove('flex');
+            });
+
+            btnGuardarDatos.addEventListener('click', () => {
+                localStorage.setItem('miArg_Nombre', inputNombre.value.trim());
+                localStorage.setItem('miArg_Apellido', inputApellido.value.trim());
+                localStorage.setItem('miArg_Dni', inputDni.value.trim());
+                localStorage.setItem('miArg_Foto', inputFoto.value.trim());
+                localStorage.setItem('miArg_Birth', inputBirth.value.trim());
+                localStorage.setItem('miArg_Issue', inputIssue.value.trim());
+                localStorage.setItem('miArg_Expiry', inputExpiry.value.trim());
+                
+                const signatureDataUrl = canvas.toDataURL('image/png');
+                localStorage.setItem('miArg_Firma', signatureDataUrl);
+
+                cargarDatos();
+                modalConfig.classList.add('hidden');
+                modalConfig.classList.remove('flex');
+            });
+        });
+    </script>
+</body>
+</html>
